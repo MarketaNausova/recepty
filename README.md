@@ -1,21 +1,37 @@
-# recepty
+# Recepty
 
 <!-- INDEX:START -->
 
 ## Kategorie
 
-- [Dezerty a sladkosti](#dezerty-a-sladkosti) (1)
+- [Dezerty a sladkosti](#dezerty-a-sladkosti) (2)
+- [Hlavní jídla](#hlavní-jídla) (2)
 
 ## Dezerty a sladkosti
 
-- [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md) — `tvaroh` `ovoce` `rybíz` `pečené` `snídaně`
+- [Kanelbolle - skořicové šneky](dezerty-a-sladkosti/kanelbolle-skoricove-sneky.md) — `skořice` `kynuté těsto` `drobné pečivo`
+- [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md) — `tvaroh` `ovoce` `snídaně` `svačina`
+
+## Hlavní jídla
+
+- [Máslové kuře (Butter Chicken)](hlavni-jidla/maslove-kure-butter-chicken.md) — `maso` `kuře` `indické` `bezlepkové`
+- [Vepřový guláš: nejlepší recept na pravou hospodskou klasiku](hlavni-jidla/veprovy-gulas.md) — `vepřové` `guláš` `česká kuchyně`
 
 ## Štítky
 
+- **bezlepkové**: [Máslové kuře (Butter Chicken)](hlavni-jidla/maslove-kure-butter-chicken.md)
+- **česká kuchyně**: [Vepřový guláš: nejlepší recept na pravou hospodskou klasiku](hlavni-jidla/veprovy-gulas.md)
+- **drobné pečivo**: [Kanelbolle - skořicové šneky](dezerty-a-sladkosti/kanelbolle-skoricove-sneky.md)
+- **guláš**: [Vepřový guláš: nejlepší recept na pravou hospodskou klasiku](hlavni-jidla/veprovy-gulas.md)
+- **indické**: [Máslové kuře (Butter Chicken)](hlavni-jidla/maslove-kure-butter-chicken.md)
+- **kuře**: [Máslové kuře (Butter Chicken)](hlavni-jidla/maslove-kure-butter-chicken.md)
+- **kynuté těsto**: [Kanelbolle - skořicové šneky](dezerty-a-sladkosti/kanelbolle-skoricove-sneky.md)
+- **maso**: [Máslové kuře (Butter Chicken)](hlavni-jidla/maslove-kure-butter-chicken.md)
 - **ovoce**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
-- **pečené**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
-- **rybíz**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
+- **skořice**: [Kanelbolle - skořicové šneky](dezerty-a-sladkosti/kanelbolle-skoricove-sneky.md)
 - **snídaně**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
+- **svačina**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
 - **tvaroh**: [Pečený tvaroh s rybízem nebo jiným ovocem](dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md)
+- **vepřové**: [Vepřový guláš: nejlepší recept na pravou hospodskou klasiku](hlavni-jidla/veprovy-gulas.md)
 
 <!-- INDEX:END -->
