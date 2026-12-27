@@ -48,6 +48,10 @@ pridano: 2026-11-29
 9. Okraje potřeme rozšlehaným bílkem, do důlků dáváme povidla a posypeme žmolenkou.
 10. Plech vložíme do trouby předehřáté na 180 °C a při této teplotě pečeme cca 25-30 minut.
 
-## Poznámky
+## Poznámky ze zdroje
 
-- Zdroj je kniha p. Bohdalové Hádej, kam půjdeme na večeři.
+- Zdroj je kniha p. Bohdalové Hádej, kam pŭjdeme na večeři.
+
+## Moje poznámky
+
+-

@@ -37,7 +37,7 @@ pridano: 2026-11-29
 4. Jakmile bude maso měkké, guláš zahustěte moukou rozmíchanou dohladka v troše studené vody. Směs zašlehejte do guláše metličkou, aby se nevytvořily hrudky. Případně můžete zahustit strouhaným chlebem nebo strouhanou bramborou.
 5. Nechte ještě asi 15 minut dusit, aby se mouka provařila a ztratila pachuť. Nakonec guláš dochuťte a přidejte promnutou majoránku.
 
-## Poznámky
+## Poznámky ze zdroje
 
 Tipy a triky ze zdroje:
 
@@ -46,3 +46,7 @@ Tipy a triky ze zdroje:
 - Jakmile maso změkne, je potřeba guláš zahustit. Tradičně se používá hladká mouka rozkvedlaná v troše vody, ale lze použít i nastrouhaný chleba nebo najemno nastrouhaná brambora varného typu C, která se v guláši úplně rozvaří.
 - Na závěr nezapomeňte guláš dochutit rozemnutou majoránkou, která se k vepřovému masu báječně hodí. Pokud máte rádi pikantní jídla, můžete na závěr přidat nakrájenou chilli papričku, nebo naopak na začátku přidat společně s mletou sladkou paprikou i trochu pálivé.
 - Guláš podávejte s houskovým knedlíkem nebo kváskovým chlebem, omáčku posypte natenko nakrájenou cibulí.
+
+## Moje poznámky
+
+-

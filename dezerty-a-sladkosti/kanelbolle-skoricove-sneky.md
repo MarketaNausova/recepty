@@ -41,6 +41,6 @@ pridano: 2026-11-29
 5. Poté potřeme rozšlehaným vejcem a pocukrujeme krystalovým nebo perličkovým cukrem.
 6. Troubu předehřejeme na 210 °C. Šneky pečeme 9-13 minut a necháme vychladnout na mřížce.
 
-## Poznámky
+## Moje poznámky
 
 - V Norsku jsem to ještě jedli s vanilkovým pudinkem uprostřed. Tzn. uvařit hustší pudink a před pečením dát do středu kousek pudinku.

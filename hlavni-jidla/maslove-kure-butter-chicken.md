@@ -72,7 +72,7 @@ pridano: 2026-11-29
 23. Vypněte plotýnku a do hotového pokrmu vmíchejte máslo.
 24. Máslové kuře podávejte například s květákovou rýží nebo nějakými plackami na styl naanu.
 
-## Poznámky
+## Poznámky ze zdroje
 
 Tipy ze zdroje:
 
@@ -81,3 +81,7 @@ Tipy ze zdroje:
 - Přibližně 40–60 g smetany nahraďte kešu pastou, připravenou z 20–30 g kešu ořechů. Namočte je na 20–30 minut do horké vody (nebo na 2 hodiny do studené), sceďte a rozmixujte se 2 lžícemi vody do úplně hladké směsi. Tuhle pastu vmíchejte (nebo vmixujte) do omáčky před přidáním smetany. Dodá omáčce typickou chuťovou jemnost a zároveň hebkost, která je tak oblíbená v indických restauracích.
 - Uvařenou omáčku dochuťte 1–2 lžičkami kasuri methi (sušených listů pískavice, pozor ne semínek), které před použitím jemně promněte mezi dlaněmi, aby se otevřelo jejich aroma.
 - Na úplný závěr přidejte 10–20 g másla navíc. V tradičním makhani tak omáčka získá typický výrazný máslový charakter. Máslo se už nevaří, jen se nechá v horké omáčce rozpustit, aby zůstala jeho chuť čistá a výrazná.
+
+## Moje poznámky
+
+-

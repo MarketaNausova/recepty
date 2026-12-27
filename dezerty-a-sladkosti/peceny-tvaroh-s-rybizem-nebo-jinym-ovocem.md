@@ -30,7 +30,11 @@ pridano: 2026-11-29
 5. Směs přelijeme do připravené zapékací misky a povrch uhladíme. Vložíme do předehřáté trouby a pečeme 30–40 minut dozlatova. Propečení zkontrolujeme špejlí.
 6. Hotový dezert necháme krátce vychladnout a podáváme.
 
-## Poznámky
+## Poznámky ze zdroje
 
 - Zapékací miska cca 25 × 20 cm.
 - Ke žloutkům můžeme přidat i rozmačkaný menší banán, tvaroh bude sladší a zmírní tak kyselkavou chuť rybízu. (Poznámka autorky)
+
+## Moje poznámky
+
+-
