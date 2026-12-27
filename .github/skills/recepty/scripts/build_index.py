@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 
 START, END = "<!-- INDEX:START -->", "<!-- INDEX:END -->"
+RECIPES = "kategorie"  # folder holding one subfolder per category
 CZ = "aábcčdďeéěfghiíjklmnňoópqrřsštťuúůvwxyýzž"
 
 
@@ -44,7 +45,7 @@ def anchor(text):
 
 def build(root):
     by_cat, by_tag = defaultdict(list), defaultdict(list)
-    for path in root.glob("*/*.md"):
+    for path in root.glob(f"{RECIPES}/*/*.md"):
         if path.parent.name.startswith("."):
             continue
         meta = parse(path)

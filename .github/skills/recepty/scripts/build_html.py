@@ -8,7 +8,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-from build_index import parse, sort_key
+from build_index import RECIPES, parse, sort_key
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 OUT = "docs"
@@ -168,13 +168,13 @@ def build(root):
     out = root / OUT
     out.mkdir(exist_ok=True)
     by_cat, by_tag, written = defaultdict(list), defaultdict(list), set()
-    for path in root.glob("*/*.md"):
-        if path.parent.name.startswith(".") or path.parent.name == OUT:
+    for path in (root / RECIPES).glob("*/*.md"):
+        if path.parent.name.startswith("."):
             continue
         meta = parse(path)
         if not meta:
             continue
-        rel = path.relative_to(root).with_suffix(".html").as_posix()
+        rel = path.relative_to(root / RECIPES).with_suffix(".html").as_posix()
         target = out / rel
         target.parent.mkdir(exist_ok=True)
         target.write_text(render_recipe(path, meta), encoding="utf-8")
