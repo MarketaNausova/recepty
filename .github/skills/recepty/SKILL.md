@@ -28,12 +28,16 @@ A recipe without the `zdroj` field is a manual recipe.
 3. Determine the category following "Choosing a category" below. Do not save anything until the category is settled.
 4. Build the file from the template below, following "Fidelity to the source" strictly.
 5. Save it as `<category-slug>/<recipe-slug>.md`.
-6. Run `python3 .github/skills/recepty/scripts/build_index.py .` from the repository root, which regenerates the index in `README.md` (categories, alphabetical order, tags).
+6. Run the build scripts from the repository root:
+   - `python3 .github/skills/recepty/scripts/build_index.py .` regenerates the index in `README.md` (categories, alphabetical order, tags).
+   - `python3 .github/skills/recepty/scripts/build_html.py .` regenerates the HTML website in `docs/` (one page per recipe with checkable ingredients, plus `index.html`). It also removes pages of deleted or moved recipes.
+
+   Whenever these instructions say "run the build scripts", run both commands in this order.
 7. Tell the user where the recipe was saved and under which category. Do not push or commit unless asked.
 
 ## Choosing a category
 
-List existing categories from the folders in the repository (`ls -d */`, ignoring hidden folders). Read the exact name with diacritics (e.g. `Hlavní jídla`) from the `kategorie` field of any recipe in that folder. If the folder is empty, derive it from the slug.
+List existing categories from the folders in the repository (`ls -d */`, ignoring hidden folders and `docs/`, which holds the generated website). Read the exact name with diacritics (e.g. `Hlavní jídla`) from the `kategorie` field of any recipe in that folder. If the folder is empty, derive it from the slug.
 
 1. **The user specified a category:**
    - Use it. If it matches an existing category (even without diacritics or in a different form), use the existing one.
@@ -43,7 +47,7 @@ List existing categories from the folders in the repository (`ls -d */`, ignorin
    - If you are unsure or several categories fit, ask and offer the 2 to 3 best existing categories.
 3. **No existing category fits, or none exist:** ask the user whether to create a new one. Propose a concrete name, e.g. "Create a new category Polévky?". Do not create a new folder without confirmation.
 
-When moving a recipe to another category, change `kategorie` in the frontmatter, move the file to the right folder, and run the index script again.
+When moving a recipe to another category, change `kategorie` in the frontmatter, move the file to the right folder, and run the build scripts again.
 
 ## File template
 
@@ -133,7 +137,7 @@ Use this when a file with the same `zdroj` already exists and the user agrees to
 3. Fetch the page and build the recipe following "Fidelity to the source".
 4. Replace `nazev`, `porce`, `cas`, the header line, `## Suroviny`, `## Postup` and `## Poznámky ze zdroje`. Keep `kategorie`, `stitky`, `pridano`, `zdroj` and the file name as they are, because the user may have edited them.
 5. Put the saved `## Moje poznámky` back unchanged as the last section and check that it is identical to the original.
-6. Run the index script and tell the user briefly which ingredients, steps or notes changed.
+6. Run the build scripts and tell the user briefly which ingredients, steps or notes changed.
 
 ## Manual recipes
 
@@ -143,8 +147,8 @@ Use this when the user gives a recipe without a URL (pasted, dictated or typed t
 - `pridano` is today's date. `nazev` is required, so ask if it is missing. Add `porce` and `cas` only if the user gave them. Propose 2 to 5 `stitky` from the content, as for web recipes. Choose the category following "Choosing a category".
 - Fidelity applies to the user's text: keep ingredients, amounts, units and steps as given. Do not add, correct, improve or reorder anything. If something is unclear, ask or keep it as written. Keep the user's wording and do not translate unless asked. Equipment lines are not ingredients: put them in `## Moje poznámky`.
 - Notes or tips the user wrote together with the recipe go into `## Moje poznámky` verbatim. Without any, leave the `-` placeholder.
-- Tidying a hand-written file: add missing frontmatter fields, fix the section headings to match the template, keep all content, and run the index script. `nazev` and `kategorie` are required. Do not touch `## Moje poznámky`.
-- Editing an existing manual recipe: change only what the user asked for.
+- Tidying a hand-written file: add missing frontmatter fields, fix the section headings to match the template, keep all content, and run the build scripts. `nazev` and `kategorie` are required. Do not touch `## Moje poznámky`.
+- Editing an existing manual recipe: change only what the user asked for, then run the build scripts.
 
 ## Rules
 
@@ -159,12 +163,14 @@ Use this when the user gives a recipe without a URL (pasted, dictated or typed t
 - Every file ends with `## Moje poznámky`. See "Source notes and own notes".
 - The file name (slug) is lowercase, without diacritics, words separated by hyphens: `svickova-na-smetane.md`. The same applies to the category folder: `hlavni-jidla/`.
 - Do not sort files within a category folder manually; alphabetical order comes from the index in `README.md`, which is generated by the script, never by hand.
+- Never edit files in `docs/` by hand. The `.md` files are the single source of truth; the website is regenerated from them by `build_html.py`. Its look lives in `.github/skills/recepty/assets/` (`style.css`, `recept.js`).
 
 ## Repository structure
 
 ```
 recepty/
 ├── README.md              # intro + auto-generated index
+├── docs/                  # generated HTML website (GitHub Pages), never edit by hand
 ├── dezerty/
 │   └── tvarohovy-kolac.md
 ├── hlavni-jidla/
