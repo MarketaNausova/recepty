@@ -1,8 +1,9 @@
-(() => {
-  const boxes = [...document.querySelectorAll(".suroviny input[type=checkbox]")];
-  if (!boxes.length) return;
-  const key = "recepty:" + location.pathname;
-  // index keeps duplicate ingredients (same text in two groups) apart
+for (const name of ["suroviny", "postup"]) {
+  const section = document.querySelector("section." + name);
+  const boxes = section ? [...section.querySelectorAll("input[type=checkbox]")] : [];
+  if (!boxes.length) continue;
+  const key = "recepty:" + name + ":" + location.pathname;
+  // index keeps duplicate items (same text in two groups) apart
   const id = (box, i) => i + "|" + box.nextElementSibling.textContent.trim();
 
   let saved = [];
@@ -23,8 +24,8 @@
     b.addEventListener("change", save);
   });
 
-  document.querySelector(".suroviny .reset")?.addEventListener("click", () => {
+  section.querySelector(".reset")?.addEventListener("click", () => {
     boxes.forEach((b) => (b.checked = false));
     save();
   });
-})();
+}

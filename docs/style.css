@@ -129,6 +129,28 @@ ul.stitky a {
 .postup li { margin-bottom: .8rem; padding-left: .3rem; }
 .postup li::marker { color: var(--accent); font-weight: 700; }
 
+.kroky label {
+  display: flex;
+  gap: .75rem;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.kroky input {
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: .15rem 0 0;
+  accent-color: var(--accent);
+}
+
+.kroky input:checked + span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.kroky li:has(input:checked)::marker { color: var(--muted); }
+
 /* wide screens: ingredients on the left, steps and notes on the right */
 @media (min-width: 60rem) {
   .obsah:has(.postup) {

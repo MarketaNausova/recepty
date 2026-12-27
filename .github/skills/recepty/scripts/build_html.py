@@ -51,7 +51,11 @@ def inline(text):
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, text)
 
 
-def blocks(lines):
+def checkbox(text):
+    return f'<label><input type="checkbox"><span>{inline(text)}</span></label>'
+
+
+def blocks(lines, steps=False):
     out, para, lst = [], [], None
 
     def flush():
@@ -62,8 +66,10 @@ def blocks(lines):
         if lst and lst["items"]:
             tag = "ol" if lst["kind"] == "ol" else "ul"
             attr = ' class="checklist"' if lst["kind"] == "check" else ""
-            if lst["kind"] == "ol" and lst["start"] != 1:
-                attr = f' start="{lst["start"]}"'
+            if lst["kind"] == "ol":
+                attr = ' class="kroky"' if steps else ""
+                if lst["start"] != 1:
+                    attr += f' start="{lst["start"]}"'
             items = "\n".join(f"<li>{i}</li>" for i in lst["items"])
             out.append(f"<{tag}{attr}>\n{items}\n</{tag}>")
         lst = None
@@ -83,11 +89,11 @@ def blocks(lines):
             n = len(m.group(1))
             out.append(f"<h{n}>{inline(m.group(2))}</h{n}>")
         elif m := re.match(r"\s*[-*] \[[ xX]\]\s*(.*)", line):
-            add("check", f'<label><input type="checkbox"><span>{inline(m.group(1))}</span></label>')
+            add("check", checkbox(m.group(1)))
         elif m := re.match(r"\s*[-*](?:\s+(.*)|$)", line):
             add("ul", inline(m.group(1) or ""))
         elif m := re.match(r"\s*(\d+)\.\s+(.*)", line):
-            add("ol", inline(m.group(2)), int(m.group(1)))
+            add("ol", checkbox(m.group(2)) if steps else inline(m.group(2)), int(m.group(1)))
         elif not line.strip():
             flush()
         elif lst and lst["items"] and line[:1].isspace():
@@ -111,11 +117,11 @@ def render_recipe(path, meta):
     sections = []
     for part in parts[1:]:
         title, _, rest = part.partition("\n")
-        content = blocks(rest.splitlines())
+        cls = slug(title)
+        content = blocks(rest.splitlines(), steps=cls == "postup")
         if not content:
             continue
-        cls = slug(title)
-        if cls == "suroviny" and "checklist" in content:
+        if 'type="checkbox"' in content:
             content += '\n<button type="button" class="reset">Odškrtat vše</button>'
         sections.append(f'<section class="{cls}">\n<h2>{inline(title)}</h2>\n{content}\n</section>')
     page = f"""<nav class="top"><a href="../index.html">← Všechny recepty</a></nav>
