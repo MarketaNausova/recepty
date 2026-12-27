@@ -129,6 +129,7 @@ def render_recipe(path, meta):
 <header>
 {blocks(parts[0].splitlines())}
 {tag_list(meta["stitky"], "../")}
+<label class="prepinac" hidden><input type="checkbox" id="nezhasinat" autocomplete="off"> Nezhasínat obrazovku</label>
 </header>
 <div class="obsah">
 {chr(10).join(sections)}

@@ -29,3 +29,25 @@ for (const name of ["suroviny", "postup"]) {
     save();
   });
 }
+
+const wakeToggle = document.querySelector("#nezhasinat");
+if (wakeToggle && "wakeLock" in navigator) {
+  wakeToggle.closest("label").hidden = false;
+  let lock = null;
+
+  const acquire = async () => {
+    try {
+      lock = await navigator.wakeLock.request("screen");
+      lock.addEventListener("release", () => (lock = null));
+    } catch {
+      wakeToggle.checked = false;
+    }
+  };
+
+  wakeToggle.addEventListener("change", () => (wakeToggle.checked ? acquire() : lock?.release()));
+
+  // the browser drops the lock whenever the page is hidden (tab switch, screen off)
+  document.addEventListener("visibilitychange", () => {
+    if (wakeToggle.checked && !lock && document.visibilityState === "visible") acquire();
+  });
+}
