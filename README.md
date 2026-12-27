@@ -1,5 +1,7 @@
 # Recepty
 
+Webová verze: [marketanausova.github.io/recepty](https://marketanausova.github.io/recepty/index.html)
+
 <!-- INDEX:START -->
 
 ## Kategorie
