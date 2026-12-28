@@ -49,4 +49,4 @@ Tipy a triky ze zdroje:
 
 ## Moje poznámky
 
--
+- Příště zkusit bez rajčatového protlaku, byl tam docela cítit.
