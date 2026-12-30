@@ -40,7 +40,8 @@ def link(m):
         return label
     if "://" in url:
         return f'<a href="{url}" rel="noopener">{label}</a>'
-    return f'<a href="{re.sub(r"[.]md(#|$)", r".html\1", url)}">{label}</a>'
+    html_url = re.sub(r"[.]md(#|$)", r".html\1", url)
+    return f'<a href="{html_url}">{label}</a>'
 
 
 def inline(text):

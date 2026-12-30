@@ -9,6 +9,7 @@ Webová verze: [marketanausova.github.io/recepty](https://marketanausova.github.
 - [Další](#další) (3)
 - [Dezerty a sladkosti](#dezerty-a-sladkosti) (32)
 - [Hlavní jídla](#hlavní-jídla) (4)
+- [Pizza](#pizza) (1)
 - [Snacky](#snacky) (7)
 
 ## Další
@@ -58,6 +59,10 @@ Webová verze: [marketanausova.github.io/recepty](https://marketanausova.github.
 - [Máslové kuře (Butter Chicken)](kategorie/hlavni-jidla/maslove-kure-butter-chicken.md) — `maso` `kuře` `indické` `bezlepkové`
 - [Vepřový guláš: nejlepší recept na pravou hospodskou klasiku](kategorie/hlavni-jidla/veprovy-gulas.md) — `vepřové` `guláš` `česká kuchyně`
 - [Zapečené brambory (Hlučkovi)](kategorie/hlavni-jidla/zapecene-brambory-hluckovi.md) — `brambory` `maso` `slanina` `klobása`
+
+## Pizza
+
+- [Sugo](kategorie/pizza/sugo.md) — `rajčata` `omáčka` `pizza`
 
 ## Snacky
 
@@ -113,10 +118,12 @@ Webová verze: [marketanausova.github.io/recepty](https://marketanausova.github.
 - **medovník**: [Medovník (starý recept)](kategorie/dezerty-a-sladkosti/medovnik-stary-recept.md)
 - **moučník na plech**: [Makovec](kategorie/dezerty-a-sladkosti/makovec.md), [Táč](kategorie/dezerty-a-sladkosti/tac.md)
 - **nanukové**: [Studené nanukové řezy](kategorie/dezerty-a-sladkosti/studene-nanukove-rezy.md)
+- **omáčka**: [Sugo](kategorie/pizza/sugo.md)
 - **ořechy**: [Išelská kolečka](kategorie/dezerty-a-sladkosti/iselska-kolecka.md), [Kakaové rohlíčky (Vašíčková)](kategorie/dezerty-a-sladkosti/kakaove-rohlicky-vasickova.md), [Ořechové tyčinky](kategorie/dezerty-a-sladkosti/orechove-tycinky.md), [Šalamoun](kategorie/dezerty-a-sladkosti/salamoun.md), [Šohajky](kategorie/dezerty-a-sladkosti/sohajky.md), [Trojlístky](kategorie/dezerty-a-sladkosti/trojlistky.md), [Vanilkové rohlíčky](kategorie/dezerty-a-sladkosti/vanilkove-rohlicky.md), [Výborné ořechové řezy (Juchová)](kategorie/dezerty-a-sladkosti/vyborne-orechove-rezy-juchova.md), [Žabí huby (ořechové tašky)](kategorie/dezerty-a-sladkosti/zabi-huby-orechove-tasky.md)
 - **ovoce**: [Pečený čaj](kategorie/dalsi/peceny-caj.md), [Pečený tvaroh s rybízem nebo jiným ovocem](kategorie/dezerty-a-sladkosti/peceny-tvaroh-s-rybizem-nebo-jinym-ovocem.md), [Táč](kategorie/dezerty-a-sladkosti/tac.md)
 - **perník**: [Cuketový perník](kategorie/dezerty-a-sladkosti/cuketovy-pernik.md), [Perníčky](kategorie/dezerty-a-sladkosti/pernicky.md), [Vánoční perník (babička)](kategorie/dezerty-a-sladkosti/vanocni-pernik-babicka.md)
 - **piškoty**: [Brambory](kategorie/dezerty-a-sladkosti/brambory.md), [Jablečný dort](kategorie/dezerty-a-sladkosti/jablecny-dort.md)
+- **pizza**: [Sugo](kategorie/pizza/sugo.md)
 - **pomazánka**: [Česneková pomazánka](kategorie/snacky/cesnekova-pomazanka.md), [Řepová pomazánka](kategorie/snacky/repova-pomazanka.md)
 - **povidla**: [Dvojctihodné koláčky](kategorie/dezerty-a-sladkosti/dvojctihodne-kolacky.md)
 - **preclíčky**: [Slané pečivo svatební (Sára + Michal)](kategorie/snacky/slane-pecivo-svatebni-sara-michal.md)
@@ -124,6 +131,7 @@ Webová verze: [marketanausova.github.io/recepty](https://marketanausova.github.
 - **pudink**: [Buchta snů](kategorie/dezerty-a-sladkosti/buchta-snu.md), [Jablečný dort](kategorie/dezerty-a-sladkosti/jablecny-dort.md)
 - **pusinky**: [Kokosky (Vašíčková)](kategorie/dezerty-a-sladkosti/kokosky-vasickova.md)
 - **quinoa**: [Bulgur a quinoa s kuřetem](kategorie/hlavni-jidla/bulgur-a-quinoa-s-kuretem.md)
+- **rajčata**: [Sugo](kategorie/pizza/sugo.md)
 - **rozinky**: [Vánočka (Iva)](kategorie/dezerty-a-sladkosti/vanocka-iva.md), [Vánočka (moc dobrá od Moniky)](kategorie/dezerty-a-sladkosti/vanocka-moc-dobra-od-moniky.md)
 - **rum**: [Pečený čaj](kategorie/dalsi/peceny-caj.md), [Šohajky](kategorie/dezerty-a-sladkosti/sohajky.md), [Žabí huby (ořechové tašky)](kategorie/dezerty-a-sladkosti/zabi-huby-orechove-tasky.md)
 - **rybíz**: [Pečený čaj](kategorie/dalsi/peceny-caj.md)
